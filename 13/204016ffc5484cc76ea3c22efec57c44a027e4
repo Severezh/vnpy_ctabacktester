@@ -1,0 +1,37 @@
+vnpy_ctabacktester/ui/widget.py
+  9ef041db5ee1f543 245-247,250-258,260-265,267-270,272-275,280-283,290-299,301-304,306-307,310-312,388,399-402
+  ae7bdfb60e758389 308
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.2.22",
+  "base_commit_sha": "13204016ffc5484cc76ea3c22efec57c44a027e4",
+  "prompts": {
+    "9ef041db5ee1f543": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4b764897-92be-4cb1-96d2-b5ecfd240eab",
+        "model": "claude-opus-4.6"
+      },
+      "human_author": "zhongyj4",
+      "messages": [],
+      "total_additions": 68,
+      "total_deletions": 22,
+      "accepted_lines": 56,
+      "overriden_lines": 7
+    },
+    "ae7bdfb60e758389": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "4cbc4b7f-2e8e-46b1-8dd5-b08bb8510a0f",
+        "model": "claude-sonnet-4.6"
+      },
+      "human_author": "zhongyj4",
+      "messages": [],
+      "total_additions": 1470,
+      "total_deletions": 1468,
+      "accepted_lines": 1003,
+      "overriden_lines": 215
+    }
+  }
+}
